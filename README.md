@@ -8,3 +8,9 @@
 Build failed with 1 error(s) in 1.1s
 При сборке выдает синтаксическую ошибку.
 
+
+![dotnet --list-sdks + dotnet --info](image/dotnet.png)
+
+
+![dotnet new console -n CheckSetup создаем проект](image/show_proj.png)
+![dotnet run --project CheckSetup запускаем проект](image/run_proj.png)
